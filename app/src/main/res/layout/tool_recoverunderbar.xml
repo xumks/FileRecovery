@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:padding="5dp"
+    android:layout_height="wrap_content">
+    <CheckBox
+        android:id="@+id/check_all"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/font_16"
+        android:text="全选"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true"
+        android:textColor="@color/f44"/>
+
+    <TextView
+        android:id="@+id/but_reback"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:textSize="@dimen/font_16"
+        android:gravity="center"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_centerVertical="true"
+        android:text="立即导出"
+        android:paddingRight="20dp"
+        android:paddingLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:background="@drawable/selector_button_rect"
+        android:textColor="@color/white"/>
+</androidx.appcompat.widget.LinearLayoutCompat>

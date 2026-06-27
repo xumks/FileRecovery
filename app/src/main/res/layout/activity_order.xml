@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/f6"
+    tools:context=".ui.activity.OrderActivity">
+    <ImageView
+        android:layout_width="match_parent"
+        android:background="@drawable/ic_user_bg"
+        android:fitsSystemWindows="true"
+        android:layout_height="170dp"
+        tools:ignore="MissingConstraints" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="match_parent">
+        <View
+            android:id="@+id/view_status_bar_place"
+            android:layout_width="match_parent"
+            android:fitsSystemWindows="true"
+            android:layout_height="@dimen/title_bar_height"
+            tools:ignore="MissingConstraints" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_height="?actionBarSize"
+            tools:ignore="MissingConstraints">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/but_left"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentLeft="true"
+                android:layout_centerVertical="true"
+                android:padding="10dp"
+                android:src="@drawable/ic_order_o2"
+                android:visibility="visible" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txt_title"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_centerInParent="true"
+                android:gravity="center"
+                android:text="订单详情"
+                android:textColor="@color/white"
+                android:textSize="@dimen/font_20"
+                android:textStyle="bold" />
+        </RelativeLayout>
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:background="@drawable/shape_rect_white"
+        android:padding="10dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:text="订单详情"
+            android:textSize="@dimen/font_14"
+            android:textColor="@color/f3"
+            android:layout_margin="10dp"
+            android:textStyle="bold"
+            android:layout_alignParentTop="true"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/title"
+            android:layout_alignParentLeft="true"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="10dp"
+                android:text="订单编号"
+                android:textColor="@color/f3"
+                android:textSize="@dimen/font_14" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="10dp"
+                android:text="服务项目"
+                android:textColor="@color/f3"
+                android:textSize="@dimen/font_14" />
+
+            <TextView
+                android:id="@+id/txt_member"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="10dp"
+                android:text="会员期限"
+                android:textColor="@color/f3"
+                android:textSize="@dimen/font_14" />
+
+            <TextView
+                android:id="@+id/txt_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:text="支付时间"
+                android:textColor="@color/f3"
+                android:textSize="@dimen/font_14" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:layout_margin="10dp"
+                android:text="会员权益"
+                android:textColor="@color/f3"
+                android:textSize="@dimen/font_14" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_below="@id/title"
+            android:layout_width="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/txt_id"
+                android:layout_width="wrap_content"
+                android:text="12312312312312"
+                android:layout_margin="10dp"
+                android:textSize="@dimen/font_14"
+                android:textColor="@color/f66"
+                android:layout_columnWeight="0"
+                android:layout_gravity="right"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/member_name"
+                android:layout_width="wrap_content"
+                android:text="至尊会员"
+                android:textSize="@dimen/font_14"
+                android:layout_margin="10dp"
+                android:textColor="@color/f66"
+                android:layout_columnWeight="0"
+                android:layout_gravity="right"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/member_time"
+                android:layout_width="wrap_content"
+                android:text="永久会员"
+                android:textSize="@dimen/font_14"
+                android:textColor="@color/f66"
+                android:layout_gravity="right"
+                android:layout_columnWeight="1"
+                android:layout_margin="10dp"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/pay_date"
+                android:layout_width="wrap_content"
+                android:text="2022-08-09"
+                android:textSize="@dimen/font_14"
+                android:layout_margin="10dp"
+                android:textColor="@color/f66"
+                android:layout_gravity="right"
+                android:layout_columnWeight="0"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/member_desc"
+                android:layout_width="wrap_content"
+                android:text="微信聊天记录恢复\n照片修复，视频修复，音频修复，文档修复"
+                android:textSize="@dimen/font_12"
+                android:maxWidth="200dp"
+                android:textColor="@color/f66"
+                android:layout_gravity="right"
+                android:gravity="left|center_vertical"
+                android:layout_margin="10dp"
+                android:layout_columnWeight="0"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </RelativeLayout>
+
+</FrameLayout>

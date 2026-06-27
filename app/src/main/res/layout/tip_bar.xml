@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="#FFF0F7FD"
+    android:layout_margin="5dp"
+    android:padding="10dp"
+    android:id="@+id/tip_main"
+    android:animateLayoutChanges="true"
+    android:layoutAnimation="@anim/layoutanim"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/tip_user"
+        android:layout_width="wrap_content"
+        android:drawableLeft="@drawable/ic_paid_i0"
+        android:textColor="@color/f66"
+        android:textSize="@dimen/font_12"
+        android:layout_alignParentLeft="true"
+        android:drawablePadding="5dp"
+        android:text="vivo x21用户"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/tip_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="5dp"
+        android:layout_weight="1"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:gravity="center"
+        android:singleLine="true"
+        android:text="好友恢复找回成功"
+        android:textColor="@color/tip_content"
+        android:textSize="@dimen/font_12" />
+    <TextView
+        android:id="@+id/tip_time"
+        android:layout_weight="0"
+        android:layout_marginLeft="5dp"
+        android:layout_width="wrap_content"
+        android:textColor="@color/f99"
+        android:layout_centerInParent="true"
+        android:textSize="@dimen/font_12"
+        android:drawablePadding="5dp"
+        android:layout_alignParentRight="true"
+        android:text="1分钟前"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
+
+

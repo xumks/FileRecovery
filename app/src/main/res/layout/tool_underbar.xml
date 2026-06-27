@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:padding="5dp"
+    android:layout_height="wrap_content">
+    <CheckBox
+        android:id="@+id/check_all"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/font_16"
+        android:text="全选"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true"
+        android:textColor="@color/f44"/>
+    <TextView
+        android:drawableLeft="@drawable/ic_b6"
+        android:drawablePadding="5dp"
+        android:id="@+id/but_delete"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/font_16"
+        android:text="彻底删除"
+        android:layout_centerVertical="true"
+        android:layout_weight="2"
+        android:layout_centerInParent="true"
+        android:textColor="@color/f44"/>
+
+    <TextView
+        android:id="@+id/but_reback"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:textSize="@dimen/font_16"
+        android:gravity="center"
+        android:layout_centerVertical="true"
+        android:text="立即恢复"
+        android:paddingRight="20dp"
+        android:paddingLeft="20dp"
+        android:layout_alignParentRight="true"
+        android:background="@drawable/selector_button_rect"
+        android:textColor="@color/white"/>
+</RelativeLayout>

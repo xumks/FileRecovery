@@ -1,0 +1,154 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    compileSdk 32
+
+    defaultConfig {
+        applicationId "com.file.app"
+        minSdk 19
+        //noinspection ExpiredTargetSdkVersion
+        targetSdk 31
+        versionCode 23
+        versionName "2.3"
+        multiDexEnabled true
+    }
+    flavorDimensions "default"
+
+    /**
+     * 1、配置渠道
+     */
+    productFlavors {
+        //百度1
+        channel1 {}
+        //百度2
+        channel2 {}
+        //UC
+        channel3 {}
+        //360
+        channel4 {}
+        //搜狗
+        channel5 {}
+        //神马
+        channel6 {}
+        //抖音
+        channel7 {}
+        channel888 {}
+        channel999 {}
+        channel1000 {}
+
+    }
+
+    /**
+     * 2、渠道赋值，AndroidManifest 中的"CHANNEL_VALUE"参数
+     * 3、打所有包：gradlew clean :assembleRelease
+     */
+    productFlavors.all { flavor ->
+        flavor.manifestPlaceholders = [CHANNEL_VALUE:name]
+    }
+
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            def outputFile = output.outputFile
+            if (outputFile != null && outputFile.name.endsWith('.apk')) {
+//                def fileName = "手机数据修复精灵_${defaultConfig.versionName}_${variant.productFlavors[0].name}_list2.apk"
+                def fileName = "手机数据修复精灵_${defaultConfig.versionName}_${variant.productFlavors[0].name}.apk"
+                outputFileName = fileName
+            }
+        }
+    }
+
+//    applicationVariants.all {
+//        variant ->
+//            variant.outputs.each {
+//                output ->
+//                    def outFile = output.outputFile
+//                    if (outFile != null && outFile.name.endsWith(".apk")) {
+//                        def fileName = "FileRecovery${defaultConfig.versionName}_${variant.productFlavors[0].name.replaceAll("_", "")}.apk"
+//                        output.outputFile = new File(outFile.parent, fileName)
+//                    }
+//            }
+//    }
+
+    //配置签名参数，根据当前工程自行配置路径
+    signingConfigs {
+        release {
+            storeFile file('../filerecovery')
+            storePassword '123456'
+            keyAlias = 'filerecovery'
+            keyPassword '123456'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+//            signingConfig signingConfigs.release  //增加了对keystore引用的配置
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    buildFeatures {
+        viewBinding true
+    }
+
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['libs']
+        }
+    }
+
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.?ar'])
+    implementation 'androidx.appcompat:appcompat:1.4.1'
+    implementation 'com.google.android.material:material:1.5.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.3'
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.4.1'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.4.1'
+    implementation 'androidx.navigation:navigation-fragment:2.4.1'
+    implementation 'androidx.navigation:navigation-ui:2.4.1'
+    implementation 'androidx.multidex:multidex:2.0.1'
+
+    // 友盟基础组件库（所有友盟业务SDK都依赖基础组件库）
+    implementation  'com.umeng.umsdk:common:9.5.2'// (必选)
+    implementation  'com.umeng.umsdk:asms:1.6.3'// 必选
+    implementation 'com.umeng.umsdk:apm:1.7.0'// U-APM产品包依赖(必选)
+    implementation 'com.umeng.umsdk:link:1.2.0'//集成U-Link，可选，如要统计分享回流次数和分享新增用户指标则必选
+
+    //事件触发
+//    implementation 'org.greenrobot:eventbus:3.2.0'
+
+    implementation 'io.github.jeremyliao:live-event-bus-x:1.8.0'
+    //权限工具
+//    api 'com.yanzhenjie:permission:1.1.0'
+
+    //权限工具
+//    api 'pub.devrel:easypermissions:3.0.0'
+
+//    api 'com.github.dfqin:grantor:2.5'
+
+    //权限工具
+//    api 'pub.devrel:easypermissions:3.0.0'
+    //腾讯Office文件处理
+//    api 'com.tencent.tbs.tbssdk:sdk:44181'
+
+    implementation 'com.tencent.tbs:tbssdk:44286'
+
+//    api files('libs/tbs_sdk_thirdapp_v4.3.0.386_44286_sharewithdownloadwithfile_withoutGame_obfs_20230210_114429.jar')
+
+    //支付宝sdk
+    api files('libs/alipaysdk-15.8.03.210428205839.aar')
+
+    //Glide4
+    implementation 'com.github.bumptech.glide:glide:4.11.0'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.11.0'
+    api project(":xutils");
+    api project(":nicespinner");
+    api project(":library");
+}

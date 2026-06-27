@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:animateLayoutChanges="true"
+    android:layout_height="wrap_content">
+
+    <org.angmarch.views.NiceSpinner
+        android:id="@+id/sp_t0"
+        android:layout_width="0dp"
+        android:textSize="@dimen/font_14"
+        android:text="来源"
+        android:layout_height="wrap_content"
+        android:layout_weight="1" />
+
+    <org.angmarch.views.NiceSpinner
+        android:id="@+id/sp_t1"
+        android:text="时间"
+        android:layout_width="0dp"
+        android:textSize="@dimen/font_14"
+        android:layout_height="wrap_content"
+        android:layout_weight="1" />
+
+    <org.angmarch.views.NiceSpinner
+        android:id="@+id/sp_t2"
+        android:layout_width="0dp"
+        android:text="大小"
+        android:textSize="@dimen/font_14"
+        android:visibility="gone"
+        android:layout_height="wrap_content"
+        android:layout_weight="1" />
+
+    <EditText
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:hint="文件名称"
+        android:id="@+id/sp_e0"
+        android:visibility="gone"
+        android:imeOptions="actionSearch"
+        android:inputType="textAutoComplete"
+        android:layout_gravity="center_vertical"
+        android:drawableRight="@drawable/ic_f0"
+        android:gravity="center_horizontal"
+        android:background="@drawable/shape_rect_edit"
+        android:text=""
+        android:singleLine="true"
+        android:drawablePadding="5dp"
+        android:paddingLeft="5dp"
+        android:paddingRight="5dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp"
+        android:textSize="@dimen/font_14"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
+
+

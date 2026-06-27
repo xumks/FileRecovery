@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">手机数据修复精灵</string>
+    <string name="txt_adservice">客服咨询</string>
+
+    <string name="txt_picture">图片恢复</string>
+    <string name="txt_music">音频恢复</string>
+    <string name="txt_vedio">视频恢复</string>
+    <string name="txt_office">文档恢复</string>
+
+    <string name="txt_wxfriends">好友恢复找回</string>
+    <string name="txt_wxrecord">聊天记录恢复</string>
+    <string name="txt_memorial">备忘录恢复</string>
+    <string name="txt_sms">短信恢复</string>
+    <string name="txt_wxpay">账单恢复</string>
+    <string name="txt_qq">QQ恢复</string>
+
+    <string name="txt_wx">ID加好友</string>
+    <string name="txt_apple">苹果手机恢复</string>
+
+    <string name="txt_wxqr">客服微信二维码</string>
+    <string name="txt_wxinfo">由于系统限制，该服务需要工程师全程协助，请添加客服微信二维码，进行数据操作。</string>
+    <string name="txt_wxreturn">返回主页</string>
+    <string name="title_home">主页</string>
+    <string name="title_help">案例</string>
+    <string name="title_order">订单</string>
+    <string name="title_user">我的</string>
+
+    <array name="picture_size">
+        <item>10KB以下</item>
+        <item>10KB-3MB</item>
+        <item>3MB以上</item>
+    </array>
+
+    <array name="file_size">
+        <item>1MB以下</item>
+        <item>1MB-30MB</item>
+        <item>30MB以上</item>
+    </array>
+    <array name="file_day">
+        <item>7天之内</item>
+        <item>7天-30天内</item>
+        <item>30天以上</item>
+    </array>
+    <array name="file_from">
+        <item>全部</item>
+        <item>相册</item>
+        <item>缓存</item>
+        <item>微信</item>
+        <item>QQ</item>
+        <item>短视频</item>
+        <item>其他</item>
+    </array>
+
+    <array name="music_from">
+        <item>全部</item>
+        <item>录音</item>
+        <item>缓存</item>
+        <item>微信</item>
+        <item>QQ</item>
+        <item>短视频</item>
+        <item>其他</item>
+    </array>
+
+    <array name="office_from">
+        <item>全部</item>
+        <item>Excel文档</item>
+        <item>Word文档</item>
+        <item>PDF文档</item>
+        <item>PPT文档</item>
+        <item>压缩文件</item>
+        <item>其他文件</item>
+    </array>
+
+</resources>

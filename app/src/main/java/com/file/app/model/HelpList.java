@@ -1,0 +1,69 @@
+package com.file.app.model;
+
+import android.content.Context;
+import android.util.Log;
+import android.widget.Toast;
+
+import com.file.app.config.Configs;
+import com.file.app.db.DbMain;
+import com.file.app.event.NetEvent;
+import com.file.app.event.NetResult;
+import com.file.app.ui.fragment.help.HelpAdapter;
+import com.file.app.ui.fragment.help.HelpItem;
+
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
+import org.xutils.common.Callback;
+import org.xutils.http.RequestParams;
+import org.xutils.x;
+
+import java.util.ArrayList;
+
+/***
+ * 帮助列表
+ */
+public class HelpList {
+    public static void onGetConfig(Context context, HelpAdapter adapter, NetEvent event){
+        try {
+            RequestParams params = new RequestParams(Configs.HTTP_HELPLIST);
+            NetModel.onNetHttp(params, new NetResult() {
+                @Override
+                public void onResult(int rcode, String result) {
+                    try {
+                        if(rcode==0) {
+                            JSONObject object = new JSONObject(result);
+                            int code = object.optInt("code");
+                            String msg = object.optString("msg");
+                            if (code == 0) {
+                                JSONArray data = object.optJSONArray("data");
+                                int size = data.length();
+                                ArrayList<HelpItem> list =new ArrayList<>();
+                                for (int i = size - 1; i >= 0; i--) {
+                                    JSONObject obj = data.optJSONObject(i);
+                                    HelpItem item = new HelpItem();
+                                    item.setId(obj.optInt("id"));
+                                    item.setTitle(obj.optString("title"));
+                                    item.setTitle_img(obj.optString("title_img"));
+                                    item.setContent(obj.optString("content"));
+                                    item.setCreate_date(obj.optString("create_date"));
+                                    list.add(item);
+                                }
+                                adapter.setList(list);
+
+                            }else{
+                                Toast.makeText(context, msg, Toast.LENGTH_SHORT).show();
+                            }
+                            event.onLoad(code, msg);
+                        }
+                    } catch (JSONException e) {
+                        e.printStackTrace();
+                    }
+
+                }
+            });
+        }catch (Exception ex){
+            ex.printStackTrace();
+        }
+    }
+}

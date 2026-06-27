@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".ui.activity.paid.PaidActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:textSize="@dimen/font_18"
+        android:layout_margin="10dp"
+        android:textColor="@color/f3"
+        android:text="会员好评"
+        android:layout_height="wrap_content"/>
+
+    <com.file.app.widget.CListView
+        android:id="@+id/list_hp"
+        android:listSelector="@color/list_bg2"
+        android:scrollbars="none"
+        android:layout_margin="5dp"
+        android:divider="@color/list_bg2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</androidx.appcompat.widget.LinearLayoutCompat>

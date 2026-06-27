@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/f6"
+    android:orientation="vertical"
+    tools:context=".ui.fragment.user.UserFragment">
+
+    <View
+        android:id="@+id/view_status_bar_place"
+        android:layout_width="match_parent"
+        android:fitsSystemWindows="true"
+        android:background="@color/white"
+        android:layout_height="@dimen/title_bar_height"/>
+
+    <com.google.android.material.tabs.TabLayout
+        android:layout_width="match_parent"
+        app:tabMode="fixed"
+        android:id="@+id/tab_order"
+        android:background="@color/white"
+        app:tabIndicatorColor="@color/purple_500"
+        app:tabSelectedTextColor="@color/purple_500"
+        app:tabIndicatorFullWidth="false"
+        app:tabIndicatorHeight="2dp"
+        app:tabTextAppearance="@style/TabLayoutTextStyle"
+        app:tabTextColor="@color/f66"
+        android:layout_height="wrap_content">
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="match_parent"
+            android:text="全部订单"
+            android:id="@+id/tab_all"
+            android:layout_height="wrap_content"/>
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="match_parent"
+            android:text="未支付"
+            android:id="@+id/tab_unpaid"
+            android:layout_height="wrap_content"/>
+
+        <com.google.android.material.tabs.TabItem
+            android:layout_width="match_parent"
+            android:text="已支付"
+            android:id="@+id/tab_paid"
+            android:layout_height="wrap_content"/>
+    </com.google.android.material.tabs.TabLayout>
+
+    <ListView
+        android:id="@+id/order_list"
+        android:dividerHeight="20dp"
+        android:divider="@null"
+        android:scrollbars="none"
+        android:layout_margin="5dp"
+        android:listSelector="#0000"
+        android:layout_width="match_parent"
+        android:visibility="gone"
+        android:layout_height="match_parent"/>
+
+    <ImageView
+        android:id="@+id/order_no"
+        android:layout_gravity="center"
+        android:layout_width="match_parent"
+        android:src="@drawable/ic_order_o1"
+        android:layout_height="match_parent"/>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

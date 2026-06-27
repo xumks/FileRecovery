@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_rect_white"
+        android:padding="5dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/txt_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:text="正在扫描"
+            android:textColor="@color/f66"
+            android:textSize="@dimen/font_18" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:layout_margin="10dp" />
+
+        <androidx.core.widget.ContentLoadingProgressBar
+            android:id="@+id/prb_load"
+            android:indeterminate="true"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginTop="15dp"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@+id/txt_load"
+                android:layout_width="match_parent"
+                android:text="正在初始化..."
+                android:textColor="@color/f99"
+                android:textSize="@dimen/font_12"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/txt_progress"
+                android:layout_width="match_parent"
+                android:gravity="right"
+                android:layout_weight="1"
+                android:textColor="@color/purple_500"
+                android:textSize="@dimen/font_12"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <TextView
+            android:padding="15dp"
+            android:id="@+id/btn_enter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@null"
+            android:text="停止扫描"
+            android:gravity="center"
+            android:textColor="@color/but_hx0"
+            android:textSize="@dimen/font_16" />
+
+    </LinearLayout>
+
+</LinearLayout>
